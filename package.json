@@ -1,0 +1,19 @@
+{
+  "name": "envsync-cli",
+  "version": "1.0.0",
+  "description": "Discover, document, and validate environment variables in Node.js projects.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": { "envsync": "src/cli.js" },
+  "exports": { ".": "./src/index.js" },
+  "files": ["src", "README.md", "LICENSE", "SECURITY.md"],
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check src/index.js && node --check src/cli.js",
+    "prepack": "npm test"
+  },
+  "engines": { "node": ">=18.0.0" },
+  "keywords": ["environment-variables", "dotenv", "env", "configuration", "cli", "developer-tools"],
+  "license": "MIT",
+  "author": "EnvSync contributors"
+}
